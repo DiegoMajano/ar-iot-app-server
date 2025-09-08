@@ -38,6 +38,8 @@ app.get('/api/sensors/:id', (req, res) => {
         ...reading,
         timestamp
     });
+
+    console.log(`Sensor ${info.id} - Temp: ${reading.temperature}°C, Hum: ${reading.humidity}%, Status: ${reading.status}, Time: ${timestamp}`);
 });
 
 const PORT = process.env.PORT || 3001;
